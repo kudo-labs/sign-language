@@ -1,0 +1,16 @@
+[project]
+name = "sing-language-bisindo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "kaggle>=1.7.4.5",
+    "kagglehub>=0.3.13",
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.2",
+    "opencv-python>=4.11.0.86",
+    "scikit-learn>=1.7.1",
+    "selenium>=4.35.0",
+    "tensorflow>=2.20.0",
+]
